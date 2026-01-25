@@ -7,23 +7,14 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from "@/components/ui/carousel";
-import React, { useRef, useState } from "react";
+import React, { useRef } from "react";
 import MagicCoat from "@/public/productImage/596ad2_04e087ef2d684e10b97ea13d2e15c086~mv2.avif";
 import AntiHumidity from "@/public/productImage/596ad2_d7716508c0b7499a896e9bd3e999c1b8~mv2.avif";
 import ThermoActivated from "@/public/productImage/596ad2_e0ea83e1c4534cdaa9b8657d27f71845~mv2.avif";
 import Image from "next/image";
 import Autoplay from "embla-carousel-autoplay";
 import { motion } from "framer-motion";
-import {
-  Sparkles,
-  Star,
-  ShoppingCart,
-  Heart,
-  Zap,
-  Shield,
-  Leaf,
-  ArrowRight,
-} from "lucide-react";
+import { Sparkles, Heart, Shield, Leaf, ArrowRight } from "lucide-react";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { IconCard } from "@/components/ui/IconCard";
 import { ProductGrid } from "../product";
@@ -338,7 +329,7 @@ const HomePage = () => {
       {/* Container for rest of content */}
       <div className="container mx-auto max-w-7xl space-y-8">
         <section className="border-b border-border py-16 md:py-20">
-          <div className="container">
+          <div className="container mx-auto">
             <SectionHeading
               title="The LUXORA Difference"
               subtitle="Experience beauty without compromise"
@@ -358,7 +349,7 @@ const HomePage = () => {
 
         {/* Featured Products */}
         <section className="py-16 md:py-20">
-          <div className="container">
+          <div className="container mx-auto">
             <div className="flex flex-col items-start justify-between gap-4 md:flex-row md:items-end">
               <SectionHeading
                 title="Featured Products"
@@ -380,7 +371,7 @@ const HomePage = () => {
 
         {/* Banner Section */}
         <section className="relative overflow-hidden bg-muted py-16 md:py-24">
-          <div className="container">
+          <div className="container mx-auto">
             <div className="mx-auto max-w-2xl text-center">
               <h2 className="font-serif text-3xl font-bold tracking-tight text-foreground md:text-4xl">
                 Timeless Elegance, <br />
@@ -409,7 +400,7 @@ const HomePage = () => {
 
         {/* Bestsellers */}
         <section className="py-16 md:py-20">
-          <div className="container">
+          <div className="container mx-auto">
             <SectionHeading
               title="Bestsellers"
               subtitle="Discover what everyone's talking about"

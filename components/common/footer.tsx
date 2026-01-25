@@ -41,7 +41,7 @@ export const Footer = () => {
   return (
     <footer className="border-t border-border bg-card">
       {/* Main Footer */}
-      <div className=" max-w-6xl mx-auto w-full py-12 md:py-16">
+      <div className="container mx-auto w-full py-12 md:py-16">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-5">
           {/* Brand Column */}
           <div className="lg:col-span-2">
@@ -149,7 +149,7 @@ export const Footer = () => {
 
       {/* Bottom Bar */}
       <div className="border-t border-border  max-w-6xl mx-auto w-full">
-        <div className="container flex flex-col items-center justify-between gap-4 py-6 md:flex-row">
+        <div className="container mx-auto flex flex-col items-center justify-between gap-4 py-6 md:flex-row">
           <p className="font-sans text-xs text-muted-foreground">
             © {new Date().getFullYear()} LUXORA. All rights reserved.
           </p>
